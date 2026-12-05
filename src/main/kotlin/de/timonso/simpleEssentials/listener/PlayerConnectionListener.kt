@@ -1,8 +1,8 @@
 package de.timonso.simpleEssentials.listener
 
 import de.timonso.simpleEssentials.util.prefix.ConnectionPrefix
-import dev.slne.surf.surfapi.bukkit.api.util.forEachPlayer
-import dev.slne.surf.surfapi.core.api.messages.adventure.sendText
+import dev.slne.surf.api.paper.util.forEachPlayer
+import dev.slne.surf.api.core.messages.adventure.sendText
 import org.bukkit.event.EventHandler
 import org.bukkit.event.Listener
 import org.bukkit.event.player.PlayerJoinEvent

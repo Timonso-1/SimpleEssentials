@@ -5,7 +5,7 @@ import de.timonso.simpleEssentials.util.permission.SimpleEssentialsRegistry
 import de.timonso.simpleEssentials.util.prefix.CommandPrefix
 import dev.jorel.commandapi.kotlindsl.commandTree
 import dev.jorel.commandapi.kotlindsl.playerExecutor
-import dev.slne.surf.surfapi.core.api.messages.adventure.sendText
+import dev.slne.surf.api.core.messages.adventure.sendText
 
 fun backCommand() = commandTree("back") {
     withPermission(SimpleEssentialsRegistry.BACK_COMMAND)
