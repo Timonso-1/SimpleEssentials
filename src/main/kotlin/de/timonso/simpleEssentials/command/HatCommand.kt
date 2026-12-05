@@ -11,12 +11,13 @@ import dev.slne.surf.api.core.messages.adventure.sendText
 import net.kyori.adventure.text.Component
 import net.kyori.adventure.text.event.HoverEvent
 import org.bukkit.entity.Player
+import org.bukkit.inventory.EquipmentSlot
 
 fun hatCommand() = commandTree("hat") {
     withPermission(SimpleEssentialsRegistry.HAT_COMMAND)
     playerExecutor { player, _ ->
         val itemInMainHand = player.inventory.itemInMainHand
-        player.inventory.helmet = itemInMainHand
+        player.inventory.setItem(EquipmentSlot.HEAD, itemInMainHand)
 
         if (itemInMainHand.type.isAir) {
             player.sendText {
@@ -40,7 +41,7 @@ fun hatCommand() = commandTree("hat") {
         playerExecutor { executor, args ->
             val player: Player by args
             val itemInMainHand = executor.inventory.itemInMainHand
-            player.inventory.helmet = itemInMainHand
+            player.inventory.setItem(EquipmentSlot.HEAD, itemInMainHand)
 
             if (itemInMainHand.type.isAir) {
                 executor.sendText {
