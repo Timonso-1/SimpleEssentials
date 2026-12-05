@@ -1,6 +1,6 @@
 package de.timonso.simpleEssentials.util.permission
 
-import dev.slne.surf.surfapi.bukkit.api.permission.PermissionRegistry
+import dev.slne.surf.api.paper.permission.PermissionRegistry
 
 object SimpleEssentialsRegistry : PermissionRegistry() {
     private const val PREFIX = "simpleessentials"

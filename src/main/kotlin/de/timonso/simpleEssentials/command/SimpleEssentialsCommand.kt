@@ -5,7 +5,7 @@ import de.timonso.simpleEssentials.util.prefix.CommandPrefix
 import dev.jorel.commandapi.kotlindsl.commandTree
 import dev.jorel.commandapi.kotlindsl.literalArgument
 import dev.jorel.commandapi.kotlindsl.playerExecutor
-import dev.slne.surf.surfapi.core.api.messages.adventure.sendText
+import dev.slne.surf.api.core.messages.adventure.sendText
 import org.bukkit.plugin.java.JavaPlugin
 import java.util.logging.Level
 

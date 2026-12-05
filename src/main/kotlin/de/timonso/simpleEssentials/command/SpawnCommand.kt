@@ -4,7 +4,7 @@ import de.timonso.simpleEssentials.manager.SpawnLocationManager
 import de.timonso.simpleEssentials.util.permission.SimpleEssentialsRegistry
 import de.timonso.simpleEssentials.util.prefix.CommandPrefix
 import dev.jorel.commandapi.kotlindsl.*
-import dev.slne.surf.surfapi.core.api.messages.adventure.sendText
+import dev.slne.surf.api.core.messages.adventure.sendText
 import org.bukkit.Location
 import org.bukkit.World
 import org.bukkit.entity.Player

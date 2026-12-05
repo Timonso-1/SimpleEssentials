@@ -3,9 +3,9 @@ package de.timonso.simpleEssentials.command.vanilla
 import de.timonso.simpleEssentials.util.permission.SimpleEssentialsRegistry
 import de.timonso.simpleEssentials.util.prefix.CommandPrefix
 import dev.jorel.commandapi.kotlindsl.*
-import dev.slne.surf.surfapi.core.api.messages.adventure.buildText
-import dev.slne.surf.surfapi.core.api.messages.adventure.clickCopiesToClipboard
-import dev.slne.surf.surfapi.core.api.messages.adventure.sendText
+import dev.slne.surf.api.core.messages.adventure.buildText
+import dev.slne.surf.api.core.messages.adventure.clickCopiesToClipboard
+import dev.slne.surf.api.core.messages.adventure.sendText
 import org.bukkit.World
 
 fun seedCommand() = commandTree("seed") {
