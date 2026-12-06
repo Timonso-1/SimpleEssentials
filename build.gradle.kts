@@ -12,7 +12,7 @@ plugins {
     id("dev.slne.surf.api.gradle.paper-plugin")
 }
 
-group = "de.timonso"
+group = "dev.timonso"
 version = findProperty("version") as String
 
 surfPaperPluginApi {
